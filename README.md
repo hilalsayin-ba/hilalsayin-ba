@@ -1,16 +1,17 @@
-## Hi there 👋
+# Merhaba, ben Hilal Sayın
 
-<!--
-**hilalsayin-ba/hilalsayin-ba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hakkımda
 
-Here are some ideas to get you started:
+Aydın Adnan Menderes Üniversitesi Yönetim Bilişim Sistemleri
+3. sınıf öğrencisiyim.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+İş analizi, sistem analizi ve tasarımı ile backend yazılım
+geliştirme alanlarında kendimi geliştiriyorum.
+
+## Çalıştığım Teknolojiler
+
+- C#
+- ASP.NET Core Web API
+- MySQL
+- Entity Framework Core
+- Postman
